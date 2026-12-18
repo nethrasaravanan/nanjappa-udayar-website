@@ -636,5 +636,23 @@ html {
     border: 0;
     display: block;
 }
+.product-card .product-image {
+    width: 100% !important;
+    height: 180px !important;
+    max-height: 180px !important;
+    overflow: hidden !important;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.product-card .product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+}
 
 
