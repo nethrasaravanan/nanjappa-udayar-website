@@ -654,5 +654,44 @@ html {
     object-position: center !important;
     display: block !important;
 }
+/* Fix Product Cards Layout */
+
+.product-container {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 28px !important;
+    align-items: stretch;
+}
+
+.product-card {
+    width: 100% !important;
+    min-width: 0;
+    padding: 18px !important;
+    overflow: hidden;
+}
+
+.product-card .product-image {
+    width: 100% !important;
+    height: 180px !important;
+    overflow: hidden !important;
+}
+
+.product-card .product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+@media (max-width: 768px) {
+    .product-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-container {
+        grid-template-columns: 1fr !important;
+    }
+}
 
 
